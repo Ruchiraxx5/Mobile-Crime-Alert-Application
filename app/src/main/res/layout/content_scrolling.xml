@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior"
+    tools:context=".Help Page"
+    tools:showIn="@layout/activity_scrolling">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/text_margin"
+        android:text="Crime Alert Application Help Page
+
+
+
+
+        Welcome to the Crime Alert Application Help Page This guide will help you navigate and use the Crime Alert Application efficiently.
+
+
+
+
+
+
+        Below are instructions and troubleshooting tips for various features of the application. Getting Started Downloading the App iOS Users:
+        Open the App Store on your iPhone, search for &quot;Crime Alert,&quot; and tap &quot;Download.&quot; Android Users: Open Google Play Store, search for &quot;Crime Alert,&quot; and tap &quot;Install.&quot;
+
+
+
+
+
+
+
+        Installing the App Follow the on-screen instructions to install the app. Once installed, open the app to begin the setup process.
+
+
+
+
+      Viewing Alerts
+      Alerts will appear on your home screen.
+
+
+
+
+
+      Reporting a Crime
+      Tap the Alert new Incident button on the home screen.
+      Fill in the required details (type of crime, location, time, description).
+      Optionally, attach photos or videos.
+      Tap Submit.
+
+
+
+
+      Settings and Notifications
+      Customizing Notifications
+      Tap on the Settings icon
+      Go to Notifications.
+      Select the types of alerts you wish to receive and adjust the frequency.
+
+
+
+
+      Privacy Settings
+      In the Settings menu, go to Privacy.
+      Adjust who can see your reports and what information is shared.
+
+
+
+
+
+
+
+      Troubleshooting
+      Common Issues
+      App Crashing: Ensure your app is updated to the latest version. Restart your device and try again.
+      Notification Issues: Verify that notifications are enabled in both the app settings and your device settings.
+
+
+
+
+
+      Thank you for using our Crime Alert Application. Your safety is our priority. Stay Alert and stay safe!
+
+" />
+
+</androidx.core.widget.NestedScrollView>
